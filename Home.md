@@ -1,6 +1,6 @@
 Welcome to the ChookEggCount wiki!
 
-Please let me know if you find the images useful for testing your egg-detection algorithms. I'm still in the early stages but happy with my initial results. My current detection performance against the RAW_images_16July_2016 image sets is as follows:
+Please let me know if you find the images useful for testing your egg-detection algorithms. I'm still in the early stages but happy with my initial results. The detection performance is not good when there are hens in the image (high false alarm as well as obscured eggs, of course), or when the light level is low (the IR illumination washes the image out to greyscale during the evening). My current detection performance against the RAW_images_16July_2016 image sets is as follows:
 
 ChookEggCount Detection Performance Results (at 26 July, 2016):
 * No. images = 138
