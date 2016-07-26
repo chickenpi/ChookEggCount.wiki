@@ -1,1 +1,1 @@
-{ You can check out the live video streams from the chook house here: ppp.iinet.net.au }
+{ You can check out the live video streams from the chook house here: http://ppp.iinet.net.au }
